@@ -38,7 +38,7 @@ xml 5NcE91ofpsw 390 5.6
 xml 5NcE91ofpsw 420 5.6
 xml FWkSxiwamcg 2040 5.6
 xml FWkSxiwamcg 2070 5.6
-xml FWkSxiwamcg 810 22.5
+xml FWkSxiwamcg 810 22.6
 xml FWkSxiwamcg 840 28.2
 xml FWkSxiwamcg 870 5.6
 xml GAXW_9Ja4l8 4950 5.6
