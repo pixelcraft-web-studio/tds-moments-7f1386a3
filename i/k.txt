@@ -1,0 +1,4 @@
+keep JinEP8_dgL8 600 3.1
+keep JinEP8_dgL8 630 3.1
+kinds JinEP8_dgL8 1020 3.1
+kinds JinEP8_dgL8 1050 3.1
