@@ -79,10 +79,12 @@ xls MQgOy5RNNz0 4350 8.5
 xls MQgOy5RNNz0 4380 8.5
 xls QGCDHvrQp-E 450 8.5
 xls QGCDHvrQp-E 480 8.5
-xlsx aJnygTpma7M 7200 8.8
-xlsx aJnygTpma7M 7230 8.8
-xlsx ce18AYM71Y8 6240 8.8
-xlsx ce18AYM71Y8 6270 8.8
+xlsx 4U0GqYrET5s 510 8.5
+xlsx 4U0GqYrET5s 540 8.5
+xlsx aJnygTpma7M 7200 8.5
+xlsx aJnygTpma7M 7230 8.5
+xlsx ce18AYM71Y8 6240 8.5
+xlsx ce18AYM71Y8 6270 8.5
 xlx aJnygTpma7M 7200 9.3
 xlx aJnygTpma7M 7230 9.3
 xlxx g0WRBXuZs8o 1620 9.3
