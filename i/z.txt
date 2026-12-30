@@ -5,7 +5,7 @@ zaats b_Qojb9gLzA 60 18.4
 zaats b_Qojb9gLzA 90 18.4
 zada FXZzXm2_3KI 2040 9.4
 zada FXZzXm2_3KI 2070 47.1
-zada FXZzXm2_3KI 2100 37.6
+zada FXZzXm2_3KI 2100 37.7
 zadate 1lxrb_ezP-g 2400 9.7
 zadate 1lxrb_ezP-g 2430 9.7
 zafyaa XZWeIpR1658 2460 9.7
@@ -97,7 +97,7 @@ zauch t9Ed5QyO7qY 1680 9.7
 zauch t9Ed5QyO7qY 1710 9.7
 zav Lb5D892-2HY 300 56.5
 zav Lb5D892-2HY 330 94.1
-zav Lb5D892-2HY 360 37.6
+zav Lb5D892-2HY 360 37.7
 zavara mJM-IfeLq1Q 3240 9.7
 zavara mJM-IfeLq1Q 3270 9.7
 zayaka tT2EKRKwTpM 360 9.7
@@ -173,6 +173,7 @@ zehen oi4fDzqsCes 1050 9.7
 zehen oi4fDzqsCes 1080 9.7
 zein oi4fDzqsCes 150 9.7
 zein oi4fDzqsCes 180 9.7
+zeit b_Qojb9gLzA 150 9.2
 zeit b_Qojb9gLzA 180 9.2
 zeit t9Ed5QyO7qY 1290 18.4
 zeit t9Ed5QyO7qY 1320 18.4
@@ -375,7 +376,7 @@ zero DryMIxMf3VU 3360 8.2
 zero DryMIxMf3VU 4890 4.1
 zero DryMIxMf3VU 4920 4.1
 zero DryMIxMf3VU 7230 32.8
-zero DryMIxMf3VU 7260 36.9
+zero DryMIxMf3VU 7260 36.8
 zero DryMIxMf3VU 7290 12.3
 zero DryMIxMf3VU 7320 8.2
 zero ELZf0n_0u9w 180 4.1
@@ -725,6 +726,9 @@ zero lvZk_sc8u5I 14010 4.1
 zero lvZk_sc8u5I 5940 4.1
 zero mJM-IfeLq1Q 2670 4.1
 zero mJM-IfeLq1Q 2700 4.1
+zero mkgd9iOiICc 540 8.2
+zero mkgd9iOiICc 570 4.1
+zero mkgd9iOiICc 630 8.2
 zero nWxwqxb0FCk 750 4.1
 zero nbJVJ1RPBEg 300 16.4
 zero nbJVJ1RPBEg 330 28.7
@@ -807,7 +811,7 @@ zero pqNCD_5r0IU 4890 4.1
 zero pqNCD_5r0IU 5400 4.1
 zero pqNCD_5r0IU 5430 4.1
 zero pqNCD_5r0IU 5880 20.5
-zero pqNCD_5r0IU 5910 36.9
+zero pqNCD_5r0IU 5910 36.8
 zero pqNCD_5r0IU 5940 20.5
 zero pqNCD_5r0IU 5970 8.2
 zero pqNCD_5r0IU 6000 4.1
@@ -1565,7 +1569,7 @@ zodiac TxGY540ru3A 5490 8.2
 zodiac TxGY540ru3A 5520 16.3
 zodiac TxGY540ru3A 5550 16.3
 zodiac TxGY540ru3A 5580 40.8
-zodiac TxGY540ru3A 5610 48.9
+zodiac TxGY540ru3A 5610 49.0
 zodiac TxGY540ru3A 5640 24.5
 zodiac TxGY540ru3A 5670 8.2
 zodiac TxGY540ru3A 6960 8.2
@@ -1638,7 +1642,7 @@ zone XEdy4WK70vU 1320 5.9
 zone XEdy4WK70vU 390 5.9
 zone XEdy4WK70vU 420 5.9
 zone eirjjyP2qcQ 0 5.9
-zone eirjjyP2qcQ 1020 35.4
+zone eirjjyP2qcQ 1020 35.5
 zone eirjjyP2qcQ 1050 47.3
 zone eirjjyP2qcQ 1080 29.5
 zone eirjjyP2qcQ 1110 5.9
