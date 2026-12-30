@@ -10,5 +10,5 @@
 0th lV3i2fB8wbk 2880 8.1
 0th tsn7B7mDzw8 2940 16.2
 0th tsn7B7mDzw8 2970 16.2
-0x0 dkp4wUhCwR4 510 9.5
-0x0 dkp4wUhCwR4 540 9.5
+0x0 dkp4wUhCwR4 510 9.6
+0x0 dkp4wUhCwR4 540 9.6
