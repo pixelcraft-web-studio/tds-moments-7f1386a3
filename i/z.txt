@@ -112,6 +112,10 @@ zech WMUt7NOJGbo 90 9.4
 zee WMUt7NOJGbo 900 9.4
 zee WMUt7NOJGbo 930 9.4
 zeenu NkpT0dDU8Y4 180 9.4
+zeer jLuwLJBQkIs 330 18.9
+zeer jLuwLJBQkIs 360 18.9
+zeert jLuwLJBQkIs 360 9.4
+zeert jLuwLJBQkIs 390 9.4
 zefarb NkpT0dDU8Y4 600 9.4
 zefarb NkpT0dDU8Y4 630 9.4
 zelika 1H5Aq7HjqwQ 6090 8.9
@@ -811,6 +815,8 @@ zich NkpT0dDU8Y4 660 8.1
 zich NkpT0dDU8Y4 90 8.1
 zichte 3Xc3CA655Y4 5220 9.4
 zichte 3Xc3CA655Y4 5250 9.4
+zidi jLuwLJBQkIs 330 9.4
+zidi jLuwLJBQkIs 360 9.4
 zie 3OeMOb7gByE 0 17.2
 zie 3OeMOb7gByE 30 17.2
 zie fHWFF_pnqDk 480 17.2
@@ -829,6 +835,8 @@ ziest 6Qs3wObeWwc 540 9.4
 ziest 6Qs3wObeWwc 570 9.4
 zigen gv0WHhKelSE 1500 9.4
 zigen gv0WHhKelSE 1530 9.4
+zigher jLuwLJBQkIs 330 9.4
+zigher jLuwLJBQkIs 360 9.4
 zikar eVi5w9Gbqow 750 17.2
 zikar eVi5w9Gbqow 780 17.2
 zil EDmXVaeV-Rk 1800 26.8
@@ -1196,7 +1204,7 @@ zones QjvyiyH4rr0 1110 7.4
 zones QjvyiyH4rr0 1140 7.4
 zones eirjjyP2qcQ 0 7.4
 zones eirjjyP2qcQ 1080 7.4
-zones eirjjyP2qcQ 1110 29.4
+zones eirjjyP2qcQ 1110 29.5
 zones eirjjyP2qcQ 1140 22.1
 zones eirjjyP2qcQ 450 7.4
 zones eirjjyP2qcQ 480 7.4

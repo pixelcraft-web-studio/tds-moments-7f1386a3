@@ -1669,12 +1669,14 @@ mad2 hG5WqtbpfkI 3000 7.0
 mad2 hG5WqtbpfkI 3030 7.0
 mad2 pN1coEDNKD4 1050 7.0
 mad2 pN1coEDNKD4 1080 7.0
-mada NG1yxkl3Exw 1350 8.0
-mada XZWeIpR1658 1650 23.9
-mada XZWeIpR1658 1680 23.9
-mada y_Yy1WCooFE 2190 8.0
-mada y_Yy1WCooFE 2760 8.0
-mada y_Yy1WCooFE 2790 8.0
+mada NG1yxkl3Exw 1350 7.8
+mada XZWeIpR1658 1650 23.5
+mada XZWeIpR1658 1680 23.5
+mada igWlYl3asKw 540 7.8
+mada igWlYl3asKw 570 7.8
+mada y_Yy1WCooFE 2190 7.8
+mada y_Yy1WCooFE 2760 7.8
+mada y_Yy1WCooFE 2790 7.8
 madad _ZvnD73m40o 1410 9.4
 madad _ZvnD73m40o 1440 9.4
 madaiy NG1yxkl3Exw 2550 9.4
@@ -1687,6 +1689,8 @@ madam uKvonP6TKzk 4230 8.9
 madam uKvonP6TKzk 4260 8.9
 madame miNphxMz9wc 1890 9.4
 madame miNphxMz9wc 1920 9.4
+madamu igWlYl3asKw 540 9.4
+madamu igWlYl3asKw 570 9.4
 madan DKsLTjU17pg 1260 8.3
 madan NJPb4CSBb1I 2370 16.7
 madan NJPb4CSBb1I 2400 16.7
@@ -6654,7 +6658,7 @@ manoj B7iHBHCruCc 2430 22.1
 manoj UlUf6roSG3c 1830 7.4
 manoj UlUf6roSG3c 1860 7.4
 manoj ioUItsucm5E 120 14.7
-manoj ioUItsucm5E 150 29.4
+manoj ioUItsucm5E 150 29.5
 manoj ioUItsucm5E 180 14.7
 manoj vBqJUhbZU3c 4140 7.4
 manoj vBqJUhbZU3c 4170 7.4
@@ -20397,7 +20401,7 @@ messag Fohyjr7CVsg 7500 11.6
 messag Fohyjr7CVsg 7680 23.3
 messag Fohyjr7CVsg 7710 27.2
 messag Fohyjr7CVsg 7740 11.6
-messag Fohyjr7CVsg 7770 31.0
+messag Fohyjr7CVsg 7770 31.1
 messag Fohyjr7CVsg 7800 23.3
 messag Fohyjr7CVsg 7830 11.6
 messag Fohyjr7CVsg 7860 11.6
@@ -20888,7 +20892,7 @@ messag ytGxUwBkcXU 6240 3.9
 messag ytGxUwBkcXU 6570 7.8
 messag ytGxUwBkcXU 6600 7.8
 messag ytGxUwBkcXU 7830 23.3
-messag ytGxUwBkcXU 7860 31.0
+messag ytGxUwBkcXU 7860 31.1
 messag ytGxUwBkcXU 7890 7.8
 messag ytGxUwBkcXU 8040 7.8
 messag ytGxUwBkcXU 8070 11.6
@@ -27018,6 +27022,7 @@ missed ijia1cLUQck 6480 5.4
 missed ijia1cLUQck 6510 5.4
 missed iuYPkqjfvM8 1500 5.4
 missed iuYPkqjfvM8 1530 5.4
+missed jLuwLJBQkIs 0 5.4
 missed kY27w7bXyac 600 5.4
 missed kY27w7bXyac 630 5.4
 missed l2WJgloOfmg 6450 10.8
@@ -27566,7 +27571,7 @@ mistak B7iHBHCruCc 5640 4.1
 mistak B7iHBHCruCc 6030 4.1
 mistak B7iHBHCruCc 6060 4.1
 mistak B7iHBHCruCc 7710 8.2
-mistak B7iHBHCruCc 7740 20.4
+mistak B7iHBHCruCc 7740 20.5
 mistak B7iHBHCruCc 7770 12.3
 mistak BSFnjDbCIJE 390 4.1
 mistak BSFnjDbCIJE 420 4.1
@@ -27944,8 +27949,8 @@ mistak iuYPkqjfvM8 1950 4.1
 mistak iuYPkqjfvM8 1980 4.1
 mistak iuYPkqjfvM8 2070 8.2
 mistak iuYPkqjfvM8 210 4.1
-mistak iuYPkqjfvM8 2100 20.4
-mistak iuYPkqjfvM8 2130 20.4
+mistak iuYPkqjfvM8 2100 20.5
+mistak iuYPkqjfvM8 2130 20.5
 mistak iuYPkqjfvM8 2160 8.2
 mistak iuYPkqjfvM8 2190 4.1
 mistak iuYPkqjfvM8 2220 12.3
@@ -30049,8 +30054,8 @@ model V5dl7zkKXC0 330 3.0
 model V5dl7zkKXC0 360 3.0
 model WMUt7NOJGbo 0 18.0
 model WMUt7NOJGbo 30 18.0
-model WMUt7NOJGbo 660 48.0
-model WMUt7NOJGbo 690 48.0
+model WMUt7NOJGbo 660 48.1
+model WMUt7NOJGbo 690 48.1
 model WvMqA4Xwx_k 2670 6.0
 model WvMqA4Xwx_k 360 9.0
 model WvMqA4Xwx_k 390 9.0
@@ -37322,7 +37327,7 @@ multi 29mRGxTfRvg 3810 10.7
 multi 29mRGxTfRvg 3840 5.3
 multi 2BpCk4d2Cc0 1200 5.3
 multi 2BpCk4d2Cc0 1230 5.3
-multi 3E-ADzhr3W8 0 32.1
+multi 3E-ADzhr3W8 0 32.0
 multi 3E-ADzhr3W8 480 5.3
 multi 3E-ADzhr3W8 510 5.3
 multi 7NCUE02l1DE 1290 5.3
@@ -37351,7 +37356,7 @@ multi ELZf0n_0u9w 210 5.3
 multi ELZf0n_0u9w 270 5.3
 multi ELZf0n_0u9w 300 5.3
 multi ELZf0n_0u9w 360 16.0
-multi ELZf0n_0u9w 390 21.4
+multi ELZf0n_0u9w 390 21.3
 multi ELZf0n_0u9w 420 5.3
 multi ELZf0n_0u9w 5790 5.3
 multi ELZf0n_0u9w 5820 5.3
@@ -37443,6 +37448,8 @@ multi fXizBc03D7E 540 5.3
 multi fXizBc03D7E 570 5.3
 multi fuMKrKlaku4 360 5.3
 multi fuMKrKlaku4 390 5.3
+multi jLuwLJBQkIs 630 5.3
+multi jLuwLJBQkIs 660 5.3
 multi l-F_A8P-XSs 4890 10.7
 multi l-F_A8P-XSs 4920 10.7
 multi mJM-IfeLq1Q 1200 5.3

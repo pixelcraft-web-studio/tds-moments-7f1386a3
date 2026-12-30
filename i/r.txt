@@ -22075,7 +22075,7 @@ repres 5VlLzRRk3H4 3210 4.6
 repres 5VlLzRRk3H4 3330 4.6
 repres 5VlLzRRk3H4 3360 4.6
 repres 5VlLzRRk3H4 5010 18.4
-repres 5VlLzRRk3H4 5040 22.9
+repres 5VlLzRRk3H4 5040 23.0
 repres 5VlLzRRk3H4 5070 4.6
 repres 5VlLzRRk3H4 5100 4.6
 repres 5VlLzRRk3H4 5130 4.6
@@ -22219,7 +22219,7 @@ repres dF3zchJJKqk 960 9.2
 repres dF3zchJJKqk 990 13.8
 repres dkp4wUhCwR4 120 9.2
 repres dkp4wUhCwR4 1260 13.8
-repres dkp4wUhCwR4 1290 22.9
+repres dkp4wUhCwR4 1290 23.0
 repres dkp4wUhCwR4 1320 9.2
 repres dkp4wUhCwR4 1380 9.2
 repres dkp4wUhCwR4 1410 9.2
@@ -22332,7 +22332,7 @@ repres sXlsRhw5X94 30 4.6
 repres sXlsRhw5X94 60 4.6
 repres sXlsRhw5X94 660 4.6
 repres sXlsRhw5X94 690 13.8
-repres sXlsRhw5X94 720 22.9
+repres sXlsRhw5X94 720 23.0
 repres sXlsRhw5X94 750 13.8
 repres sXlsRhw5X94 840 4.6
 repres sXlsRhw5X94 870 4.6
@@ -33575,6 +33575,8 @@ rku _ZvnD73m40o 1980 9.4
 rku _ZvnD73m40o 2010 9.4
 rla K8L6KVGG-7o 2190 9.4
 rla K8L6KVGG-7o 2220 9.4
+rlaqim igWlYl3asKw 540 9.4
+rlaqim igWlYl3asKw 570 9.4
 rluh -M-BwxovjU8 3060 9.4
 rluh -M-BwxovjU8 3090 9.4
 rma jXj6bqy4R4c 7740 9.4
@@ -36167,7 +36169,7 @@ rotate coOYoHVrWU0 2280 7.4
 rotate coOYoHVrWU0 2310 7.4
 rotate coOYoHVrWU0 2340 7.4
 rotate coOYoHVrWU0 2370 7.4
-rotate dkp4wUhCwR4 420 29.4
+rotate dkp4wUhCwR4 420 29.5
 rotate dkp4wUhCwR4 450 36.8
 rotate dkp4wUhCwR4 480 7.4
 rotate nrk19yJnXgM 4290 7.4
@@ -42750,7 +42752,7 @@ russia RToHBe6yB_4 3990 7.4
 russia TPh1srfrWDc 3630 7.4
 russia TPh1srfrWDc 3660 7.4
 russia YbpKMIUjvK8 1350 7.4
-russia YbpKMIUjvK8 1380 29.4
+russia YbpKMIUjvK8 1380 29.5
 russia YbpKMIUjvK8 1410 22.1
 russia aN94hQ5LoAM 3120 7.4
 russia aN94hQ5LoAM 3150 7.4
@@ -42797,6 +42799,8 @@ ruul dpcFj7FO1Dw 810 9.4
 ruul dpcFj7FO1Dw 840 9.4
 ruxagg gv0WHhKelSE 1500 9.4
 ruxagg gv0WHhKelSE 1530 9.4
+ruyatu igWlYl3asKw 540 9.4
+ruyatu igWlYl3asKw 570 9.4
 rvase BSFnjDbCIJE 5670 9.4
 rvase BSFnjDbCIJE 5700 9.4
 rwa FU3cuppNuy8 4710 9.4

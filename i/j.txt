@@ -64,8 +64,8 @@ jad SdDulR-1bBM 1590 8.3
 jad SdDulR-1bBM 1620 8.3
 jad pJwCwdoPQvE 0 25.0
 jad pJwCwdoPQvE 30 25.0
-jadada tT2EKRKwTpM 30 9.4
-jadada tT2EKRKwTpM 60 9.4
+jadada igWlYl3asKw 540 8.9
+jadada igWlYl3asKw 570 8.9
 jadat y_Yy1WCooFE 2340 9.4
 jadat y_Yy1WCooFE 2370 9.4
 jaden miNphxMz9wc 4200 9.4
@@ -1871,12 +1871,13 @@ jesus nrk19yJnXgM 5370 8.1
 jesus nrk19yJnXgM 5400 8.1
 jesus wkKraaOnxQ8 2280 8.1
 jesus wkKraaOnxQ8 2310 8.1
-jet 5VlLzRRk3H4 6780 8.6
-jet 5VlLzRRk3H4 6810 8.6
-jet HisSSTHYhfU 690 8.6
-jet HisSSTHYhfU 720 8.6
-jet jXj6bqy4R4c 11820 8.6
-jet jXj6bqy4R4c 11850 8.6
+jet 5VlLzRRk3H4 6780 8.3
+jet 5VlLzRRk3H4 6810 8.3
+jet HisSSTHYhfU 690 8.3
+jet HisSSTHYhfU 720 8.3
+jet jLuwLJBQkIs 330 8.3
+jet jXj6bqy4R4c 11820 8.3
+jet jXj6bqy4R4c 11850 8.3
 jetbox TPh1srfrWDc 150 9.4
 jetbox TPh1srfrWDc 180 9.4
 jetbra 9R2cQygaoxQ 120 8.9
@@ -3893,7 +3894,7 @@ joined TiqtXjmmKFA 630 5.5
 joined V97UfXmtTOU 5340 5.5
 joined V97UfXmtTOU 5370 5.5
 joined W0WCnHlcYUw 330 16.6
-joined W0WCnHlcYUw 360 27.6
+joined W0WCnHlcYUw 360 27.7
 joined W0WCnHlcYUw 390 11.1
 joined _QtmfLyGc30 6600 5.5
 joined _QtmfLyGc30 6630 5.5
@@ -5019,7 +5020,7 @@ json Ptq0Me5tmFk 4560 6.1
 json Ptq0Me5tmFk 4590 6.1
 json Ptq0Me5tmFk 4650 3.0
 json Ptq0Me5tmFk 5310 18.2
-json Ptq0Me5tmFk 5340 27.3
+json Ptq0Me5tmFk 5340 27.4
 json Ptq0Me5tmFk 5370 9.1
 json Ptq0Me5tmFk 5760 3.0
 json Ptq0Me5tmFk 5790 3.0
@@ -5102,7 +5103,7 @@ json TiqtXjmmKFA 9240 3.0
 json TiqtXjmmKFA 9300 3.0
 json TiqtXjmmKFA 9330 3.0
 json TiqtXjmmKFA 9780 15.2
-json TiqtXjmmKFA 9810 27.3
+json TiqtXjmmKFA 9810 27.4
 json TiqtXjmmKFA 9840 18.2
 json TiqtXjmmKFA 9870 6.1
 json TiqtXjmmKFA 9960 6.1
@@ -5398,7 +5399,7 @@ json fpxvSk7Qa_I 3900 18.2
 json fpxvSk7Qa_I 5130 3.0
 json fuMKrKlaku4 1200 6.1
 json fuMKrKlaku4 540 6.1
-json fuMKrKlaku4 570 27.3
+json fuMKrKlaku4 570 27.4
 json fuMKrKlaku4 600 21.3
 json fuMKrKlaku4 750 21.3
 json fuMKrKlaku4 780 21.3
