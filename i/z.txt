@@ -137,7 +137,7 @@ zero DryMIxMf3VU 3360 8.7
 zero DryMIxMf3VU 4890 4.3
 zero DryMIxMf3VU 4920 4.3
 zero DryMIxMf3VU 7230 34.7
-zero DryMIxMf3VU 7260 39.0
+zero DryMIxMf3VU 7260 39.1
 zero DryMIxMf3VU 7290 13.0
 zero DryMIxMf3VU 7320 8.7
 zero ELZf0n_0u9w 180 4.3
@@ -270,8 +270,8 @@ zero TxCA22mFuXc 540 4.3
 zero TxCA22mFuXc 5490 4.3
 zero TxCA22mFuXc 5520 8.7
 zero TxCA22mFuXc 5550 4.3
-zero TxCA22mFuXc 6000 26.0
-zero TxCA22mFuXc 6030 26.0
+zero TxCA22mFuXc 6000 26.1
+zero TxCA22mFuXc 6030 26.1
 zero TxCA22mFuXc 960 8.7
 zero TxCA22mFuXc 990 8.7
 zero TxGY540ru3A 1350 4.3
@@ -389,7 +389,7 @@ zero oL-cqokYE2A 3990 4.3
 zero oL-cqokYE2A 4080 4.3
 zero oL-cqokYE2A 4110 4.3
 zero oL-cqokYE2A 4320 8.7
-zero oL-cqokYE2A 4350 26.0
+zero oL-cqokYE2A 4350 26.1
 zero oL-cqokYE2A 4380 17.4
 zero oL-cqokYE2A 5550 8.7
 zero oL-cqokYE2A 5580 13.0
@@ -552,7 +552,7 @@ zeroth 6aOAB9L7Xjg 720 13.6
 zeroth 6aOAB9L7Xjg 930 6.8
 zeroth 6aOAB9L7Xjg 960 6.8
 zeroth 8S_jvsjtaYg 4320 20.4
-zeroth 8S_jvsjtaYg 4350 34.0
+zeroth 8S_jvsjtaYg 4350 34.1
 zeroth 8S_jvsjtaYg 4380 13.6
 zeroth DryMIxMf3VU 3210 6.8
 zeroth DryMIxMf3VU 3240 13.6
@@ -629,12 +629,12 @@ zip 23Ty7oaEtq4 2220 5.3
 zip 23Ty7oaEtq4 2580 5.3
 zip 23Ty7oaEtq4 2610 5.3
 zip 23Ty7oaEtq4 270 10.5
-zip 23Ty7oaEtq4 300 31.5
+zip 23Ty7oaEtq4 300 31.6
 zip 23Ty7oaEtq4 3030 5.3
 zip 23Ty7oaEtq4 3060 5.3
 zip 23Ty7oaEtq4 330 21.0
 zip 23Ty7oaEtq4 360 15.8
-zip 23Ty7oaEtq4 390 31.5
+zip 23Ty7oaEtq4 390 31.6
 zip 23Ty7oaEtq4 420 21.0
 zip 23Ty7oaEtq4 450 10.5
 zip 23Ty7oaEtq4 480 5.3
@@ -722,7 +722,7 @@ zip afaqw038F4Q 3600 10.5
 zip afaqw038F4Q 3990 10.5
 zip afaqw038F4Q 4020 10.5
 zip afaqw038F4Q 4050 26.3
-zip afaqw038F4Q 4080 42.0
+zip afaqw038F4Q 4080 42.1
 zip afaqw038F4Q 4110 15.8
 zip afaqw038F4Q 4650 5.3
 zip afaqw038F4Q 4680 10.5
@@ -799,7 +799,7 @@ zodiac TxGY540ru3A 5490 7.9
 zodiac TxGY540ru3A 5520 15.8
 zodiac TxGY540ru3A 5550 15.8
 zodiac TxGY540ru3A 5580 39.5
-zodiac TxGY540ru3A 5610 47.4
+zodiac TxGY540ru3A 5610 47.5
 zodiac TxGY540ru3A 5640 23.7
 zodiac TxGY540ru3A 5670 7.9
 zodiac TxGY540ru3A 6960 7.9
