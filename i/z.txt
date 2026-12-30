@@ -149,7 +149,7 @@ zero DryMIxMf3VU 3330 13.1
 zero DryMIxMf3VU 3360 8.7
 zero DryMIxMf3VU 4890 4.4
 zero DryMIxMf3VU 4920 4.4
-zero DryMIxMf3VU 7230 34.8
+zero DryMIxMf3VU 7230 34.9
 zero DryMIxMf3VU 7260 39.2
 zero DryMIxMf3VU 7290 13.1
 zero DryMIxMf3VU 7320 8.7
@@ -484,7 +484,7 @@ zero zc8PDm8lMhE 3990 4.4
 zeroed wkKraaOnxQ8 5430 9.3
 zeroed wkKraaOnxQ8 5460 9.3
 zeroet oL-cqokYE2A 3930 9.0
-zeroet oL-cqokYE2A 3960 18.0
+zeroet oL-cqokYE2A 3960 18.1
 zeroet oL-cqokYE2A 3990 9.0
 zeros -_6312YVVM8 5130 6.2
 zeros -_6312YVVM8 5160 6.2
@@ -565,7 +565,7 @@ zeroth 6aOAB9L7Xjg 720 13.7
 zeroth 6aOAB9L7Xjg 930 6.8
 zeroth 6aOAB9L7Xjg 960 6.8
 zeroth 8S_jvsjtaYg 4320 20.5
-zeroth 8S_jvsjtaYg 4350 34.1
+zeroth 8S_jvsjtaYg 4350 34.2
 zeroth 8S_jvsjtaYg 4380 13.7
 zeroth DryMIxMf3VU 3210 6.8
 zeroth DryMIxMf3VU 3240 13.7
@@ -636,7 +636,7 @@ zin 3Xc3CA655Y4 2220 9.3
 zinfoh 3Xc3CA655Y4 2190 9.3
 zinfoh 3Xc3CA655Y4 2220 9.3
 zinken 3Xc3CA655Y4 2160 9.0
-zinken 3Xc3CA655Y4 2190 18.0
+zinken 3Xc3CA655Y4 2190 18.1
 zip -_6312YVVM8 4710 5.3
 zip -_6312YVVM8 4740 5.3
 zip -p1yomJPJMo 5490 10.6
@@ -807,11 +807,11 @@ zip oL-cqokYE2A 7560 5.3
 zip s-ZQ2I1lE7Y 4440 5.3
 zip s-ZQ2I1lE7Y 4470 5.3
 zirul fxb_edJqOdU 180 9.0
-zirul fxb_edJqOdU 210 18.0
+zirul fxb_edJqOdU 210 18.1
 zitter FWkSxiwamcg 1440 9.0
 zitter FWkSxiwamcg 1470 27.1
-zitter FWkSxiwamcg 1500 18.0
-zivar 0XmIQWrB1p0 2730 18.0
+zitter FWkSxiwamcg 1500 18.1
+zivar 0XmIQWrB1p0 2730 18.1
 zivar 0XmIQWrB1p0 2760 27.1
 zivar 0XmIQWrB1p0 2790 9.0
 zivira LIbetMzVVa4 5460 9.3
@@ -1011,8 +1011,8 @@ zshrc sXlsRhw5X94 2850 8.5
 zucht 3Xc3CA655Y4 330 9.3
 zucht 3Xc3CA655Y4 360 9.3
 zuh 5iWhQWVXosU 30 36.1
-zuh 5iWhQWVXosU 60 54.1
-zuh 5iWhQWVXosU 90 18.0
+zuh 5iWhQWVXosU 60 54.2
+zuh 5iWhQWVXosU 90 18.1
 zuker 1jlKUxqRQAw 1140 9.3
 zuker 1jlKUxqRQAw 1170 9.3
 zumal 3Xc3CA655Y4 2190 9.3
