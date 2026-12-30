@@ -143,7 +143,7 @@ xml 8S_jvsjtaYg 0 38.1
 xml 8S_jvsjtaYg 1020 9.5
 xml 8S_jvsjtaYg 1080 9.5
 xml 8S_jvsjtaYg 1110 23.8
-xml 8S_jvsjtaYg 1140 19.0
+xml 8S_jvsjtaYg 1140 19.1
 xml 8S_jvsjtaYg 1170 9.5
 xml 8S_jvsjtaYg 120 14.3
 xml 8S_jvsjtaYg 1200 14.3
@@ -212,7 +212,7 @@ xml 8S_jvsjtaYg 600 4.8
 xml 8S_jvsjtaYg 6900 4.8
 xml 8S_jvsjtaYg 6930 4.8
 xml 8S_jvsjtaYg 7080 9.5
-xml 8S_jvsjtaYg 7110 19.0
+xml 8S_jvsjtaYg 7110 19.1
 xml 8S_jvsjtaYg 7140 23.8
 xml 8S_jvsjtaYg 7170 42.9
 xml 8S_jvsjtaYg 7200 38.1
@@ -221,12 +221,12 @@ xml 8S_jvsjtaYg 7260 4.8
 xml 8S_jvsjtaYg 7290 4.8
 xml 8S_jvsjtaYg 7320 14.3
 xml 8S_jvsjtaYg 7350 14.3
-xml 8S_jvsjtaYg 840 19.0
+xml 8S_jvsjtaYg 840 19.1
 xml 8S_jvsjtaYg 870 23.8
 xml 8S_jvsjtaYg 90 14.3
 xml 8S_jvsjtaYg 900 23.8
-xml 8S_jvsjtaYg 930 19.0
-xml 8S_jvsjtaYg 960 19.0
+xml 8S_jvsjtaYg 930 19.1
+xml 8S_jvsjtaYg 960 19.1
 xml 8S_jvsjtaYg 990 28.6
 xml CXRnZBaR4BY 510 4.8
 xml CXRnZBaR4BY 540 4.8
@@ -248,7 +248,7 @@ xml FOCsSa7nRCg 630 9.5
 xml FOCsSa7nRCg 6510 4.8
 xml FOCsSa7nRCg 6540 9.5
 xml FOCsSa7nRCg 6570 4.8
-xml FOCsSa7nRCg 660 19.0
+xml FOCsSa7nRCg 660 19.1
 xml FOCsSa7nRCg 690 9.5
 xml FOCsSa7nRCg 840 4.8
 xml FOCsSa7nRCg 870 4.8
@@ -256,7 +256,7 @@ xml FU3cuppNuy8 5940 4.8
 xml FU3cuppNuy8 5970 4.8
 xml FWkSxiwamcg 2040 4.8
 xml FWkSxiwamcg 2070 4.8
-xml FWkSxiwamcg 810 19.0
+xml FWkSxiwamcg 810 19.1
 xml FWkSxiwamcg 840 23.8
 xml FWkSxiwamcg 870 4.8
 xml GAXW_9Ja4l8 4950 4.8
@@ -317,12 +317,12 @@ xml MQgOy5RNNz0 1650 4.8
 xml MQgOy5RNNz0 2910 9.5
 xml MQgOy5RNNz0 2940 9.5
 xml MQgOy5RNNz0 4290 9.5
-xml MQgOy5RNNz0 4320 19.0
+xml MQgOy5RNNz0 4320 19.1
 xml MQgOy5RNNz0 4350 42.9
 xml MQgOy5RNNz0 4380 33.3
-xml MQgOy5RNNz0 450 19.0
+xml MQgOy5RNNz0 450 19.1
 xml MQgOy5RNNz0 480 38.1
-xml MQgOy5RNNz0 510 19.0
+xml MQgOy5RNNz0 510 19.1
 xml MQgOy5RNNz0 780 9.5
 xml MQgOy5RNNz0 810 14.3
 xml MQgOy5RNNz0 840 4.8
