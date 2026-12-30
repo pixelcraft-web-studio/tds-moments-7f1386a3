@@ -2444,8 +2444,8 @@ yet B7iHBHCruCc 4260 4.3
 yet CpN8MjOZ-iI 7770 4.3
 yet CpN8MjOZ-iI 7800 4.3
 yet CpN8MjOZ-iI 90 4.3
-yet DryMIxMf3VU 5460 17.0
-yet DryMIxMf3VU 5490 17.0
+yet DryMIxMf3VU 5460 17.1
+yet DryMIxMf3VU 5490 17.1
 yet EO3_qN_Ynsk 810 8.5
 yet EO3_qN_Ynsk 840 8.5
 yet Eb_7ngnH3qM 1230 4.3

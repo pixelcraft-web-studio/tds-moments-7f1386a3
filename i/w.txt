@@ -830,8 +830,8 @@ wait hG5WqtbpfkI 5040 4.1
 wait hG5WqtbpfkI 5070 4.1
 wait hG5WqtbpfkI 7320 4.1
 wait hG5WqtbpfkI 7350 4.1
-wait iMLGnriiecc 1950 20.5
-wait iMLGnriiecc 1980 20.5
+wait iMLGnriiecc 1950 20.6
+wait iMLGnriiecc 1980 20.6
 wait iMLGnriiecc 3690 4.1
 wait iMLGnriiecc 3720 4.1
 wait iMLGnriiecc 7440 4.1
@@ -15004,7 +15004,7 @@ window 1a2x_oDwHlk 1740 6.7
 window 1a2x_oDwHlk 1830 3.4
 window 1a2x_oDwHlk 1860 3.4
 window 1a2x_oDwHlk 3870 10.1
-window 1a2x_oDwHlk 3900 23.6
+window 1a2x_oDwHlk 3900 23.5
 window 1a2x_oDwHlk 3930 13.5
 window 1a2x_oDwHlk 6630 6.7
 window 1a2x_oDwHlk 6660 13.5
@@ -15041,7 +15041,7 @@ window 5NcE91ofpsw 1140 6.7
 window 5NcE91ofpsw 1170 6.7
 window 5RQbdMn04Oc 0 33.6
 window 5RQbdMn04Oc 30 37.0
-window 5RQbdMn04Oc 60 23.6
+window 5RQbdMn04Oc 60 23.5
 window 5VlLzRRk3H4 1200 10.1
 window 5VlLzRRk3H4 1230 6.7
 window 5VlLzRRk3H4 1350 10.1
@@ -15085,7 +15085,7 @@ window 8DC2d5sLgno 3360 3.4
 window 8DC2d5sLgno 4200 3.4
 window 8DC2d5sLgno 4230 3.4
 window 8DC2d5sLgno 5490 6.7
-window 8DC2d5sLgno 5520 23.6
+window 8DC2d5sLgno 5520 23.5
 window 8DC2d5sLgno 5550 16.8
 window 8S_jvsjtaYg 5760 6.7
 window 8S_jvsjtaYg 5790 6.7
@@ -15161,7 +15161,7 @@ window BCF4oFqE8Tw 1830 3.4
 window BCF4oFqE8Tw 1860 3.4
 window BCF4oFqE8Tw 1890 3.4
 window BCF4oFqE8Tw 1920 16.8
-window BCF4oFqE8Tw 1950 23.6
+window BCF4oFqE8Tw 1950 23.5
 window BCF4oFqE8Tw 1980 10.1
 window BCF4oFqE8Tw 210 3.4
 window BCF4oFqE8Tw 2190 6.7
@@ -15413,8 +15413,8 @@ window LRKDKcAN3lk 2250 6.7
 window LRKDKcAN3lk 2280 6.7
 window LRKDKcAN3lk 3120 6.7
 window LRKDKcAN3lk 3150 6.7
-window LRKDKcAN3lk 600 23.6
-window LRKDKcAN3lk 630 23.6
+window LRKDKcAN3lk 600 23.5
+window LRKDKcAN3lk 630 23.5
 window LRKDKcAN3lk 930 3.4
 window LRKDKcAN3lk 960 3.4
 window LaR6fK22HEw 4290 10.1
@@ -15502,7 +15502,7 @@ window TiqtXjmmKFA 2820 3.4
 window TiqtXjmmKFA 30 10.1
 window TiqtXjmmKFA 420 3.4
 window TiqtXjmmKFA 4230 10.1
-window TiqtXjmmKFA 4260 23.6
+window TiqtXjmmKFA 4260 23.5
 window TiqtXjmmKFA 4290 16.8
 window TiqtXjmmKFA 4320 16.8
 window TiqtXjmmKFA 4350 16.8
@@ -15768,7 +15768,7 @@ window iuYPkqjfvM8 4230 3.4
 window iuYPkqjfvM8 4530 3.4
 window iuYPkqjfvM8 4560 13.5
 window iuYPkqjfvM8 4590 20.2
-window iuYPkqjfvM8 4620 23.6
+window iuYPkqjfvM8 4620 23.5
 window iuYPkqjfvM8 4650 13.5
 window iuYPkqjfvM8 4980 6.7
 window iuYPkqjfvM8 5010 6.7
@@ -15853,8 +15853,8 @@ window mEt-i8FunG8 60 10.1
 window mEt-i8FunG8 90 6.7
 window miNphxMz9wc 150 3.4
 window miNphxMz9wc 180 3.4
-window ng2o98k983k 240 23.6
-window ng2o98k983k 270 23.6
+window ng2o98k983k 240 23.5
+window ng2o98k983k 270 23.5
 window nrk19yJnXgM 540 6.7
 window nrk19yJnXgM 570 6.7
 window oIRt0G84Wkw 5490 3.4
@@ -16194,8 +16194,8 @@ wir 6Qs3wObeWwc 450 11.5
 wir 6Qs3wObeWwc 510 11.5
 wir 6Qs3wObeWwc 540 17.2
 wir 6Qs3wObeWwc 570 5.7
-wir AERQBMIHwXA 150 34.4
-wir AERQBMIHwXA 180 34.4
+wir AERQBMIHwXA 150 34.5
+wir AERQBMIHwXA 180 34.5
 wir AMdG7IjgSPM 720 5.7
 wir AMdG7IjgSPM 750 23.0
 wir AMdG7IjgSPM 780 17.2
@@ -16205,7 +16205,7 @@ wir IafLrvnamAw 210 11.5
 wir IafLrvnamAw 240 5.7
 wir NkpT0dDU8Y4 30 28.7
 wir NkpT0dDU8Y4 360 23.0
-wir NkpT0dDU8Y4 390 34.4
+wir NkpT0dDU8Y4 390 34.5
 wir NkpT0dDU8Y4 420 11.5
 wir NkpT0dDU8Y4 60 45.9
 wir NkpT0dDU8Y4 90 17.2
@@ -16253,7 +16253,7 @@ wir t9Ed5QyO7qY 1740 5.7
 wir t9Ed5QyO7qY 300 28.7
 wir t9Ed5QyO7qY 330 40.2
 wir t9Ed5QyO7qY 360 11.5
-wir t9Ed5QyO7qY 540 34.4
+wir t9Ed5QyO7qY 540 34.5
 wir t9Ed5QyO7qY 570 45.9
 wir t9Ed5QyO7qY 600 11.5
 wir uPL3VuRqOy4 240 17.2
@@ -16262,7 +16262,7 @@ wir uPL3VuRqOy4 30 17.2
 wir uPL3VuRqOy4 60 17.2
 wir uPL3VuRqOy4 870 5.7
 wir ujnLJru2LIs 1050 11.5
-wir ujnLJru2LIs 1080 34.4
+wir ujnLJru2LIs 1080 34.5
 wir ujnLJru2LIs 1110 23.0
 wir wkbYLFEBCJg 150 11.5
 wir wkbYLFEBCJg 180 28.7
@@ -17975,6 +17975,7 @@ withou ce18AYM71Y8 480 3.6
 withou ce18AYM71Y8 510 7.2
 withou ce18AYM71Y8 5760 3.6
 withou ce18AYM71Y8 5790 3.6
+withou ce18AYM71Y8 6270 3.6
 withou ce18AYM71Y8 6300 3.6
 withou coOYoHVrWU0 2940 3.6
 withou coOYoHVrWU0 5850 3.6
@@ -19937,7 +19938,7 @@ word 5VlLzRRk3H4 4890 4.0
 word 5VlLzRRk3H4 6810 4.0
 word 5VlLzRRk3H4 6840 4.0
 word 6Y_TxEcviGs 10260 4.0
-word 6Y_TxEcviGs 10290 39.6
+word 6Y_TxEcviGs 10290 39.5
 word 6Y_TxEcviGs 10320 35.6
 word 6Y_TxEcviGs 4470 4.0
 word 6Y_TxEcviGs 4500 4.0
@@ -20214,7 +20215,6 @@ word ZzUsDE1XjhE 1140 4.0
 word ZzUsDE1XjhE 2610 4.0
 word ZzUsDE1XjhE 30 4.0
 word ZzUsDE1XjhE 60 4.0
-word _D46QrX-2iU 330 4.0
 word _D46QrX-2iU 360 4.0
 word _D46QrX-2iU 390 7.9
 word _D46QrX-2iU 420 7.9
@@ -20344,7 +20344,6 @@ word hx0BpZT1ILQ 3690 4.0
 word hx0BpZT1ILQ 3720 4.0
 word iMLGnriiecc 8340 4.0
 word iMLGnriiecc 8370 4.0
-word ioUItsucm5E 1710 4.0
 word ioUItsucm5E 1740 4.0
 word iuYPkqjfvM8 1320 11.9
 word iuYPkqjfvM8 1350 11.9
@@ -20435,7 +20434,6 @@ word q8cZ2b7WCHI 3630 4.0
 word qFJeN9V1ZsI 4050 7.9
 word qFJeN9V1ZsI 4080 7.9
 word qqgBvapfrCc 4170 4.0
-word qqgBvapfrCc 4200 4.0
 word rfscVS0vtbw 13020 4.0
 word rfscVS0vtbw 13050 7.9
 word rfscVS0vtbw 13080 4.0
@@ -27245,7 +27243,6 @@ world 6Y_TxEcviGs 7350 4.0
 world 6Y_TxEcviGs 7380 4.0
 world 6Y_TxEcviGs 8820 4.0
 world 6Y_TxEcviGs 9600 4.0
-world 6Y_TxEcviGs 9630 4.0
 world 6aOAB9L7Xjg 120 4.0
 world 6aOAB9L7Xjg 3960 8.0
 world 6aOAB9L7Xjg 3990 8.0
@@ -27254,7 +27251,7 @@ world 6tx58ZZGxrI 510 4.0
 world 6tx58ZZGxrI 600 8.0
 world 6tx58ZZGxrI 630 8.0
 world 727ECXQPTeA 2550 20.0
-world 727ECXQPTeA 2580 28.0
+world 727ECXQPTeA 2580 27.9
 world 727ECXQPTeA 2610 8.0
 world 7tggFDMXWi8 3030 4.0
 world 7tggFDMXWi8 3060 4.0
@@ -27347,7 +27344,6 @@ world GepHGs_CZdk 840 8.0
 world GepHGs_CZdk 870 8.0
 world Gf85Cw2hwEU 3030 4.0
 world Gf85Cw2hwEU 3060 4.0
-world Gf85Cw2hwEU 4140 4.0
 world Gf85Cw2hwEU 4170 4.0
 world H-9oGn_pSPo 3840 4.0
 world H-9oGn_pSPo 3870 4.0
@@ -27384,8 +27380,8 @@ world NkUmOagUORE 1110 4.0
 world NkUmOagUORE 1140 4.0
 world NkUmOagUORE 4800 4.0
 world NkUmOagUORE 4830 4.0
-world NkpT0dDU8Y4 720 28.0
-world NkpT0dDU8Y4 750 32.0
+world NkpT0dDU8Y4 720 27.9
+world NkpT0dDU8Y4 750 31.9
 world NkpT0dDU8Y4 780 4.0
 world Nrm9gor3Thk 1110 4.0
 world Nrm9gor3Thk 1140 8.0
@@ -27736,6 +27732,8 @@ world zmdjNSmRXF4 180 8.0
 world zmdjNSmRXF4 1860 12.0
 world zmdjNSmRXF4 1890 12.0
 world zmdjNSmRXF4 210 8.0
+world zxEtfHseE84 60 8.0
+world zxEtfHseE84 90 12.0
 worlds GepHGs_CZdk 840 8.7
 worlds GepHGs_CZdk 870 8.7
 worlds s-ZQ2I1lE7Y 1800 17.4
@@ -31761,7 +31759,7 @@ writte CpN8MjOZ-iI 2010 4.0
 writte CpN8MjOZ-iI 4290 4.0
 writte CpN8MjOZ-iI 4320 4.0
 writte CpN8MjOZ-iI 5820 8.0
-writte CpN8MjOZ-iI 5850 24.0
+writte CpN8MjOZ-iI 5850 23.9
 writte CpN8MjOZ-iI 5880 16.0
 writte CpN8MjOZ-iI 5910 4.0
 writte CpN8MjOZ-iI 5940 8.0
@@ -32299,6 +32297,8 @@ writte z3rta0JBeBc 3720 4.0
 writte z3rta0JBeBc 3750 4.0
 writte zc8PDm8lMhE 690 8.0
 writte zc8PDm8lMhE 720 8.0
+writte zxEtfHseE84 30 8.0
+writte zxEtfHseE84 60 8.0
 wrong -_6312YVVM8 1440 3.7
 wrong -_6312YVVM8 1470 3.7
 wrong -_6312YVVM8 1530 3.7

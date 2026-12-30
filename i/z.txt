@@ -1182,7 +1182,7 @@ zip afaqw038F4Q 3600 10.7
 zip afaqw038F4Q 3990 10.7
 zip afaqw038F4Q 4020 10.7
 zip afaqw038F4Q 4050 26.8
-zip afaqw038F4Q 4080 42.8
+zip afaqw038F4Q 4080 42.9
 zip afaqw038F4Q 4110 16.1
 zip afaqw038F4Q 4650 5.4
 zip afaqw038F4Q 4680 10.7
