@@ -73,6 +73,7 @@ kadali sfuYiW4h2bQ 5190 7.9
 kadali sfuYiW4h2bQ 5220 7.9
 kadali y_Yy1WCooFE 390 15.8
 kadali y_Yy1WCooFE 420 15.8
+kadama aN94hQ5LoAM 2220 8.5
 kadama aN94hQ5LoAM 2250 8.5
 kadama hiNUOr5c0aI 1170 8.5
 kadama wDQHJybVRD8 2490 8.5
@@ -586,6 +587,8 @@ kanaat BxENUKc8hAw 3060 9.4
 kanaat BxENUKc8hAw 3090 9.4
 kanan 8i_kmUOdRIg 1230 9.4
 kanan 8i_kmUOdRIg 1260 9.4
+kanban MUEgLWcaXTE 210 9.4
+kanban MUEgLWcaXTE 240 9.4
 kanbi 0XmIQWrB1p0 2760 8.5
 kanbi RToHBe6yB_4 2010 8.5
 kanda iuYPkqjfvM8 1620 18.7
@@ -672,7 +675,7 @@ kappel 8S_jvsjtaYg 5400 27.2
 kar a_7f_msAaVQ 3270 7.6
 kar a_7f_msAaVQ 3300 7.6
 kar eVi5w9Gbqow 1140 15.2
-kar eVi5w9Gbqow 1170 22.8
+kar eVi5w9Gbqow 1170 22.9
 kar eVi5w9Gbqow 360 15.2
 kar eVi5w9Gbqow 720 7.6
 kar hiNUOr5c0aI 1230 7.6
@@ -1951,6 +1954,7 @@ keep hx0BpZT1ILQ 2340 3.1
 keep hx0BpZT1ILQ 2370 3.1
 keep hx0BpZT1ILQ 2400 3.1
 keep hx0BpZT1ILQ 2430 3.1
+keep hx0BpZT1ILQ 5580 3.1
 keep hx0BpZT1ILQ 5610 3.1
 keep hx0BpZT1ILQ 660 3.1
 keep hx0BpZT1ILQ 690 3.1
@@ -2011,6 +2015,7 @@ keep l2zUly456eM 2340 3.1
 keep l2zUly456eM 2370 3.1
 keep l2zUly456eM 2400 3.1
 keep l2zUly456eM 2430 3.1
+keep l2zUly456eM 5580 3.1
 keep l2zUly456eM 5610 3.1
 keep l2zUly456eM 660 3.1
 keep l2zUly456eM 690 3.1
@@ -2567,6 +2572,8 @@ kenet ytLNScB0k2s 3090 9.4
 kenki 0OUODPRgPl8 3510 9.4
 kenki 0OUODPRgPl8 3540 9.4
 kenu EDmXVaeV-Rk 4920 9.4
+kepath MUEgLWcaXTE 0 9.4
+kepath MUEgLWcaXTE 30 9.4
 kept 0e0RhXREnxU 3420 5.6
 kept 0e0RhXREnxU 3450 5.6
 kept 0e0RhXREnxU 3810 11.2
@@ -4777,6 +4784,8 @@ khadir iE9xBNz1Xco 4260 8.8
 khadir iE9xBNz1Xco 4290 8.8
 khadra J666V1AGAy8 4350 9.4
 khadra J666V1AGAy8 4380 9.4
+khadzi MPV7JXTWPWI 630 9.4
+khadzi MPV7JXTWPWI 660 9.4
 khafid wDQHJybVRD8 0 9.8
 khaid gj776GZMd0o 5700 9.4
 khaid gj776GZMd0o 5730 9.4
@@ -5276,7 +5285,7 @@ kicks 8TcWGk1DJVs 330 9.4
 kid -p1yomJPJMo 3210 7.5
 kid -p1yomJPJMo 3240 7.5
 kid 8i_kmUOdRIg 480 37.3
-kid 8i_kmUOdRIg 510 89.4
+kid 8i_kmUOdRIg 510 89.5
 kid 8i_kmUOdRIg 540 52.2
 kid Lb5D892-2HY 810 22.4
 kid Lb5D892-2HY 840 22.4
@@ -5758,6 +5767,7 @@ king l2zUly456eM 5070 7.4
 king l2zUly456eM 5100 7.4
 king y_Yy1WCooFE 1800 7.4
 king y_Yy1WCooFE 1830 7.4
+kingdo MPV7JXTWPWI 0 9.8
 kingfa V45BTr0NFn8 3090 9.1
 kingfa V45BTr0NFn8 3120 18.1
 kingfa V45BTr0NFn8 3150 9.1
@@ -5945,8 +5955,8 @@ kinuli aN94hQ5LoAM 210 8.8
 kinuli aN94hQ5LoAM 240 8.8
 kinulu DKsLTjU17pg 600 9.4
 kinulu DKsLTjU17pg 630 9.4
-kinun 0Nvi6wUINiM 3960 7.9
-kinun xxC7QM4j6ek 2370 7.9
+kinun 0Nvi6wUINiM 3960 7.7
+kinun xxC7QM4j6ek 2370 7.7
 kinuna 3jj_5kVmPLs 300 7.7
 kinuna 3jj_5kVmPLs 330 7.7
 kinuna BxENUKc8hAw 3060 7.7
@@ -6438,7 +6448,7 @@ knowle -_6312YVVM8 2280 5.0
 knowle -_6312YVVM8 7440 5.0
 knowle -_6312YVVM8 7470 5.0
 knowle 0e0RhXREnxU 210 10.0
-knowle 0e0RhXREnxU 240 15.0
+knowle 0e0RhXREnxU 240 15.1
 knowle 0e0RhXREnxU 270 5.0
 knowle 0x5WK-Haz7Y 2130 5.0
 knowle 0x5WK-Haz7Y 2160 5.0
@@ -6461,8 +6471,8 @@ knowle 3Xc3CA655Y4 3210 5.0
 knowle 3Xc3CA655Y4 3240 5.0
 knowle 4P1204s1T1o 1140 5.0
 knowle 4P1204s1T1o 1170 5.0
-knowle 4P1204s1T1o 120 15.0
-knowle 4P1204s1T1o 90 15.0
+knowle 4P1204s1T1o 120 15.1
+knowle 4P1204s1T1o 90 15.1
 knowle 4ZM-krZjvDQ 150 5.0
 knowle 4ZM-krZjvDQ 180 5.0
 knowle 5NcE91ofpsw 150 5.0
@@ -6552,7 +6562,7 @@ knowle PNBZa74Gx7s 4140 5.0
 knowle PNBZa74Gx7s 4170 5.0
 knowle PYj9eOPpH7k 120 5.0
 knowle PYj9eOPpH7k 90 5.0
-knowle Ptq0Me5tmFk 4290 15.0
+knowle Ptq0Me5tmFk 4290 15.1
 knowle Ptq0Me5tmFk 4320 20.1
 knowle Ptq0Me5tmFk 4350 5.0
 knowle PvkClJMqtaY 1410 5.0
@@ -6577,7 +6587,7 @@ knowle TiqtXjmmKFA 6060 5.0
 knowle TxCA22mFuXc 300 5.0
 knowle TxCA22mFuXc 330 5.0
 knowle TxGY540ru3A 1830 10.0
-knowle TxGY540ru3A 1860 15.0
+knowle TxGY540ru3A 1860 15.1
 knowle TxGY540ru3A 1890 5.0
 knowle UlUf6roSG3c 4200 5.0
 knowle UlUf6roSG3c 4230 5.0
@@ -6586,8 +6596,8 @@ knowle V45BTr0NFn8 1170 10.0
 knowle V45BTr0NFn8 1200 5.0
 knowle V45BTr0NFn8 810 5.0
 knowle V45BTr0NFn8 840 5.0
-knowle V45BTr0NFn8 960 15.0
-knowle V45BTr0NFn8 990 15.0
+knowle V45BTr0NFn8 960 15.1
+knowle V45BTr0NFn8 990 15.1
 knowle Z31q3IYTTps 5970 5.0
 knowle Z31q3IYTTps 6000 5.0
 knowle Z31q3IYTTps 780 5.0
@@ -6616,7 +6626,7 @@ knowle jxRZuPO4EN0 300 5.0
 knowle jxRZuPO4EN0 330 5.0
 knowle jxRZuPO4EN0 390 5.0
 knowle jxRZuPO4EN0 420 10.0
-knowle jxRZuPO4EN0 450 15.0
+knowle jxRZuPO4EN0 450 15.1
 knowle jxRZuPO4EN0 480 10.0
 knowle jxRZuPO4EN0 600 5.0
 knowle jxRZuPO4EN0 630 5.0
@@ -7110,6 +7120,8 @@ knows LRKDKcAN3lk 4020 5.2
 knows LRKDKcAN3lk 4050 5.2
 knows LaR6fK22HEw 2070 10.3
 knows LaR6fK22HEw 2100 10.3
+knows LosIGgon_KM 30 5.2
+knows LosIGgon_KM 60 5.2
 knows MQgOy5RNNz0 1800 10.3
 knows MQgOy5RNNz0 1830 15.5
 knows MQgOy5RNNz0 1860 5.2
@@ -7686,7 +7698,7 @@ kul 5n73BYmRZtQ 1500 6.8
 kul 8i_kmUOdRIg 4500 6.8
 kul EDmXVaeV-Rk 4920 6.8
 kul RBsby0p-fkg 1020 20.4
-kul RBsby0p-fkg 1050 27.2
+kul RBsby0p-fkg 1050 27.3
 kul RBsby0p-fkg 1800 6.8
 kul XZWeIpR1658 1530 6.8
 kul XZWeIpR1658 1560 13.6
@@ -8037,18 +8049,18 @@ kuntum ytLNScB0k2s 5100 17.3
 kuntum ytLNScB0k2s 5130 8.7
 kunu -M-BwxovjU8 3900 6.8
 kunu 727ECXQPTeA 510 6.8
-kunu EDmXVaeV-Rk 3330 13.7
-kunu EDmXVaeV-Rk 3360 13.7
+kunu EDmXVaeV-Rk 3330 13.6
+kunu EDmXVaeV-Rk 3360 13.6
 kunu EDmXVaeV-Rk 4110 6.8
 kunu NJPb4CSBb1I 4200 6.8
-kunu RBsby0p-fkg 3570 13.7
-kunu RBsby0p-fkg 3600 13.7
+kunu RBsby0p-fkg 3570 13.6
+kunu RBsby0p-fkg 3600 13.6
 kunu dpcFj7FO1Dw 510 6.8
 kunu dpcFj7FO1Dw 540 6.8
-kunu gj776GZMd0o 5760 13.7
-kunu gj776GZMd0o 5790 13.7
-kunu hiNUOr5c0aI 1050 13.7
-kunu hiNUOr5c0aI 1080 13.7
+kunu gj776GZMd0o 5760 13.6
+kunu gj776GZMd0o 5790 13.6
+kunu hiNUOr5c0aI 1050 13.6
+kunu hiNUOr5c0aI 1080 13.6
 kunu ytLNScB0k2s 2850 6.8
 kunud NJPb4CSBb1I 2910 9.4
 kunud NJPb4CSBb1I 2940 9.4

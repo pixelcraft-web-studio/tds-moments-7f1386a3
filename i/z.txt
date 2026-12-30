@@ -641,6 +641,8 @@ zeroth TPh1srfrWDc 2250 6.9
 zeroth TPh1srfrWDc 2280 6.9
 zeroth oL-cqokYE2A 6690 6.9
 zeroth oL-cqokYE2A 6720 6.9
+zet NNiFxgANu8Y 30 8.5
+zet NNiFxgANu8Y 60 8.5
 zetzen 3OeMOb7gByE 0 8.8
 zetzen 3OeMOb7gByE 30 8.8
 zetzen EO3_qN_Ynsk 90 8.8
@@ -996,7 +998,7 @@ zoom F1kYBnY6mwg 1500 6.2
 zoom F1kYBnY6mwg 1530 12.4
 zoom F1kYBnY6mwg 1560 6.2
 zoom F1kYBnY6mwg 840 12.4
-zoom F1kYBnY6mwg 870 24.7
+zoom F1kYBnY6mwg 870 24.8
 zoom F1kYBnY6mwg 900 12.4
 zoom Gf85Cw2hwEU 1590 6.2
 zoom Gf85Cw2hwEU 1620 6.2
