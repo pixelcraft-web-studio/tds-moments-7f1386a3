@@ -554,6 +554,8 @@ xspace rfscVS0vtbw 1230 9.7
 xspace rfscVS0vtbw 1260 9.7
 xsr l2WJgloOfmg 780 19.4
 xsr l2WJgloOfmg 810 19.4
+xstate Tn6-PIqc4UM 60 9.7
+xstate Tn6-PIqc4UM 90 9.7
 xt5 6VfrL5b8lLc 3090 9.7
 xt5 6VfrL5b8lLc 3120 9.7
 xtest pqNCD_5r0IU 1320 8.6

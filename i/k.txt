@@ -1766,7 +1766,7 @@ kde 7L5QnnNYibc 840 8.7
 kde 7L5QnnNYibc 870 17.4
 kde 7L5QnnNYibc 900 17.4
 kde BCF4oFqE8Tw 1170 26.1
-kde BCF4oFqE8Tw 1200 34.8
+kde BCF4oFqE8Tw 1200 34.9
 kde BCF4oFqE8Tw 1230 8.7
 kdemi CXRnZBaR4BY 3870 9.7
 kdemi CXRnZBaR4BY 3900 9.7
@@ -3992,7 +3992,7 @@ kernel qFJeN9V1ZsI 4800 12.2
 kernel qFJeN9V1ZsI 4830 12.2
 kernel sV8HKlwsFag 180 12.2
 kernel sV8HKlwsFag 210 36.7
-kernel sV8HKlwsFag 240 30.5
+kernel sV8HKlwsFag 240 30.6
 kernel sV8HKlwsFag 270 6.1
 kernel sV8HKlwsFag 570 6.1
 kernel tsn7B7mDzw8 7950 6.1
@@ -4272,7 +4272,7 @@ key 3OdReZsvi2w 4020 6.2
 key 3OdReZsvi2w 4170 9.3
 key 3OdReZsvi2w 4200 12.4
 key 3OdReZsvi2w 4230 24.7
-key 3OdReZsvi2w 4260 49.5
+key 3OdReZsvi2w 4260 49.4
 key 3OdReZsvi2w 4290 34.0
 key 3OdReZsvi2w 4320 6.2
 key 3OdReZsvi2w 4530 6.2
@@ -5083,6 +5083,8 @@ key WyO9CYWiP20 1950 6.2
 key WyO9CYWiP20 1980 6.2
 key WyO9CYWiP20 3810 3.1
 key WyO9CYWiP20 3840 3.1
+key X65TAP8a530 180 6.2
+key X65TAP8a530 210 6.2
 key XEdy4WK70vU 570 9.3
 key XEdy4WK70vU 600 9.3
 key Xz4ORA0cOwQ 0 12.4
@@ -5835,6 +5837,10 @@ keyboa VDf7nfjLwRU 150 5.9
 keyboa VDf7nfjLwRU 180 5.9
 keyboa VDf7nfjLwRU 210 5.9
 keyboa VDf7nfjLwRU 240 5.9
+keyboa X65TAP8a530 0 5.9
+keyboa X65TAP8a530 120 5.9
+keyboa X65TAP8a530 60 5.9
+keyboa X65TAP8a530 90 11.8
 keyboa a6ioNtv2H-E 240 5.9
 keyboa a6ioNtv2H-E 270 5.9
 keyboa coOYoHVrWU0 3240 5.9
@@ -5857,8 +5863,8 @@ keyboa pbAYhZ17iTQ 180 5.9
 keyboa pbAYhZ17iTQ 5970 5.9
 keyboa pbAYhZ17iTQ 60 5.9
 keyboa pbAYhZ17iTQ 6000 5.9
-keyboa pbAYhZ17iTQ 6030 23.7
-keyboa pbAYhZ17iTQ 6060 29.6
+keyboa pbAYhZ17iTQ 6030 23.5
+keyboa pbAYhZ17iTQ 6060 29.4
 keyboa pbAYhZ17iTQ 6090 5.9
 keyboa pbAYhZ17iTQ 90 5.9
 keyboa sXlsRhw5X94 2640 5.9
@@ -5881,9 +5887,9 @@ keyboa ydOTMQC7np0 12000 11.8
 keyboa ydOTMQC7np0 12090 5.9
 keyboa ydOTMQC7np0 12120 5.9
 keyboa ydOTMQC7np0 12840 5.9
-keyboa ydOTMQC7np0 12870 23.7
+keyboa ydOTMQC7np0 12870 23.5
 keyboa ydOTMQC7np0 1290 11.8
-keyboa ydOTMQC7np0 12900 29.6
+keyboa ydOTMQC7np0 12900 29.4
 keyboa ydOTMQC7np0 12930 11.8
 keyboa ydOTMQC7np0 12990 5.9
 keyboa ydOTMQC7np0 13020 5.9
@@ -8387,8 +8393,8 @@ kinuni NAu5jFeX8n8 3090 13.9
 kinuni NAu5jFeX8n8 3120 13.9
 kinuni RBsby0p-fkg 3540 6.9
 kinuni RBsby0p-fkg 4140 13.9
-kinuni RBsby0p-fkg 4170 41.6
-kinuni RBsby0p-fkg 4200 41.6
+kinuni RBsby0p-fkg 4170 41.7
+kinuni RBsby0p-fkg 4200 41.7
 kinuni RBsby0p-fkg 4230 13.9
 kinuni RToHBe6yB_4 2640 6.9
 kinuni XZWeIpR1658 1560 13.9
@@ -9060,6 +9066,7 @@ knowin SdDulR-1bBM 5940 5.5
 knowin SdDulR-1bBM 5970 5.5
 knowin SdDulR-1bBM 6000 11.1
 knowin SdDulR-1bBM 6030 5.5
+knowin Tn6-PIqc4UM 90 5.5
 knowin TxGY540ru3A 1890 5.5
 knowin TxGY540ru3A 1920 11.1
 knowin TxGY540ru3A 1950 5.5
@@ -10343,7 +10350,7 @@ kolkat xZpdwLHW40o 1950 8.4
 kolkat xZpdwLHW40o 1980 8.4
 kolle miNphxMz9wc 1350 9.7
 kolle miNphxMz9wc 1380 9.7
-kolom qbLc5a9jdXo 1920 34.8
+kolom qbLc5a9jdXo 1920 34.9
 kolom qbLc5a9jdXo 1950 43.6
 kolom qbLc5a9jdXo 1980 8.7
 kolomy qbLc5a9jdXo 1920 9.7
@@ -11187,8 +11194,8 @@ kulta 0Nvi6wUINiM 3810 9.4
 kulta 0Nvi6wUINiM 3840 9.4
 kultu aNt9EIOC6Qo 0 10.1
 kulu BJs7JakDoIw 3360 13.2
-kulu BxENUKc8hAw 3870 26.3
-kulu BxENUKc8hAw 3900 26.3
+kulu BxENUKc8hAw 3870 26.4
+kulu BxENUKc8hAw 3900 26.4
 kulu EDmXVaeV-Rk 1650 6.6
 kulu EDmXVaeV-Rk 4920 19.8
 kulu EDmXVaeV-Rk 4950 19.8

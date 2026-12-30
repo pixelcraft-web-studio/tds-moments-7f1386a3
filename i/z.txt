@@ -1273,12 +1273,12 @@ zip 23Ty7oaEtq4 2220 5.4
 zip 23Ty7oaEtq4 2580 5.4
 zip 23Ty7oaEtq4 2610 5.4
 zip 23Ty7oaEtq4 270 10.7
-zip 23Ty7oaEtq4 300 32.1
+zip 23Ty7oaEtq4 300 32.2
 zip 23Ty7oaEtq4 3030 5.4
 zip 23Ty7oaEtq4 3060 5.4
 zip 23Ty7oaEtq4 330 21.4
 zip 23Ty7oaEtq4 360 16.1
-zip 23Ty7oaEtq4 390 32.1
+zip 23Ty7oaEtq4 390 32.2
 zip 23Ty7oaEtq4 420 21.4
 zip 23Ty7oaEtq4 450 10.7
 zip 23Ty7oaEtq4 480 5.4
