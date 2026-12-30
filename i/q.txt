@@ -1000,7 +1000,7 @@ query -_6312YVVM8 6480 7.7
 query -_6312YVVM8 6510 7.7
 query -_6312YVVM8 6540 3.9
 query -_6312YVVM8 6570 7.7
-query -_6312YVVM8 6600 19.3
+query -_6312YVVM8 6600 19.4
 query -_6312YVVM8 6630 15.5
 query -p1yomJPJMo 1980 3.9
 query -p1yomJPJMo 2190 7.7
@@ -1014,7 +1014,7 @@ query -p1yomJPJMo 3090 3.9
 query -p1yomJPJMo 3420 3.9
 query -p1yomJPJMo 3450 7.7
 query -p1yomJPJMo 3480 3.9
-query -p1yomJPJMo 3510 19.3
+query -p1yomJPJMo 3510 19.4
 query -p1yomJPJMo 3540 27.1
 query -p1yomJPJMo 3570 11.6
 query -p1yomJPJMo 3600 3.9
@@ -1038,7 +1038,7 @@ query 0x5WK-Haz7Y 3030 7.7
 query 0x5WK-Haz7Y 3090 3.9
 query 0x5WK-Haz7Y 3120 11.6
 query 0x5WK-Haz7Y 3150 23.2
-query 0x5WK-Haz7Y 3180 19.3
+query 0x5WK-Haz7Y 3180 19.4
 query 0x5WK-Haz7Y 3210 7.7
 query 0x5WK-Haz7Y 3240 7.7
 query 0x5WK-Haz7Y 3270 3.9
@@ -1101,7 +1101,7 @@ query 6aOAB9L7Xjg 3870 3.9
 query 6aOAB9L7Xjg 480 3.9
 query 6aOAB9L7Xjg 510 3.9
 query 6aOAB9L7Xjg 5370 3.9
-query 6aOAB9L7Xjg 5400 19.3
+query 6aOAB9L7Xjg 5400 19.4
 query 6aOAB9L7Xjg 5430 15.5
 query 6aOAB9L7Xjg 5490 11.6
 query 6aOAB9L7Xjg 5520 11.6
@@ -1319,8 +1319,8 @@ query PwYU_vRmcl0 8640 7.7
 query QGCDHvrQp-E 2010 3.9
 query QnLi-C_LiXk 3060 3.9
 query QnLi-C_LiXk 3090 11.6
-query QnLi-C_LiXk 3120 19.3
-query QnLi-C_LiXk 3150 19.3
+query QnLi-C_LiXk 3120 19.4
+query QnLi-C_LiXk 3150 19.4
 query QnLi-C_LiXk 3180 11.6
 query QnLi-C_LiXk 3210 3.9
 query QnLi-C_LiXk 780 3.9
@@ -2978,7 +2978,7 @@ quite H-9oGn_pSPo 2640 3.7
 quite H-9oGn_pSPo 2940 3.7
 quite H-9oGn_pSPo 2970 7.4
 quite H-9oGn_pSPo 3000 3.7
-quite H-9oGn_pSPo 3150 11.1
+quite H-9oGn_pSPo 3150 11.2
 quite H-9oGn_pSPo 3180 7.4
 quite H-9oGn_pSPo 4050 3.7
 quite H-9oGn_pSPo 4080 3.7
@@ -3077,8 +3077,8 @@ quite PNBZa74Gx7s 1740 3.7
 quite PNBZa74Gx7s 2610 3.7
 quite PNBZa74Gx7s 2640 3.7
 quite PNBZa74Gx7s 30 3.7
-quite PNBZa74Gx7s 420 11.1
-quite PNBZa74Gx7s 450 11.1
+quite PNBZa74Gx7s 420 11.2
+quite PNBZa74Gx7s 450 11.2
 quite PNBZa74Gx7s 5070 3.7
 quite PNBZa74Gx7s 5100 3.7
 quite PNBZa74Gx7s 60 3.7
@@ -3127,7 +3127,7 @@ quite TxCA22mFuXc 1860 3.7
 quite TxCA22mFuXc 2310 3.7
 quite TxCA22mFuXc 2340 3.7
 quite TxCA22mFuXc 2610 3.7
-quite TxCA22mFuXc 2640 11.1
+quite TxCA22mFuXc 2640 11.2
 quite TxCA22mFuXc 2670 7.4
 quite TxCA22mFuXc 2700 3.7
 quite TxCA22mFuXc 2730 3.7
@@ -3373,7 +3373,7 @@ quite uKvonP6TKzk 3180 3.7
 quite uKvonP6TKzk 3210 3.7
 quite uKvonP6TKzk 3690 3.7
 quite uKvonP6TKzk 3720 7.4
-quite uKvonP6TKzk 3750 11.1
+quite uKvonP6TKzk 3750 11.2
 quite uKvonP6TKzk 3780 7.4
 quite uKvonP6TKzk 5430 3.7
 quite uKvonP6TKzk 6690 3.7
@@ -3465,7 +3465,7 @@ quiz ce18AYM71Y8 60 5.8
 quiz ce18AYM71Y8 90 5.8
 quiz ijia1cLUQck 1020 11.6
 quiz ijia1cLUQck 960 11.6
-quiz ijia1cLUQck 990 23.2
+quiz ijia1cLUQck 990 23.3
 quiz ioUItsucm5E 0 5.8
 quiz ioUItsucm5E 240 11.6
 quiz ioUItsucm5E 270 11.6
